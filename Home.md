@@ -29,3 +29,10 @@ Welcome to the AdminToolboxRemake wiki!
 | `admintoolbox.use.crafting` | Allows you to use the crafting tool (safe) | 
 | `admintoolbox.use.stop` | Allows you to use the stop server tool (dangerous) | 
 | `admintoolbox.use.reload` | Allows you to use the reload server tool (dangerous) | 
+
+## Configuration
+| Config item | Type | Description |
+| ----------- | ---- | ----------- |
+| `console-log` | Boolean (true or false) | Set to true to log all tool uses to the console |
+| `wand-id` | Integer (number) | Item ID of the item you wish to use as the AdminToolbox wand |
+| `close-toolbox` | Boolean (true or false) | Set to false to keep the inventory open after using a tool |
